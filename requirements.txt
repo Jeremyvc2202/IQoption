@@ -1,0 +1,4 @@
+flask>=3.0
+# Libreria NO oficial para IQ Option (IQ Option no tiene API publica oficial)
+iqoptionapi @ git+https://github.com/Lu-Yi-Hsun/iqoptionapi.git
+websocket-client==0.56.0

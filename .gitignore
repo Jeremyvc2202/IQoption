@@ -1,0 +1,9 @@
+# entorno de Python (se crea con instalar.bat)
+venv/
+__pycache__/
+*.pyc
+
+# datos locales: clave del motor e historial de operaciones
+data/token.txt
+data/*.db
+data/*.db-*
